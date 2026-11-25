@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OFFTEC CYBER SYSTEM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="box">
+    <header>
+        <h1>OFFTEC <span>CYBER</span></h1>
+        <p>SECURITY SYSTEM INTERFACE</p>
+    </header>
+
+    <div class="status">● SYSTEM READY</div>
+
+    <h2>SESSION ANALYZER</h2>
+    <p class="description">CENTRO DE ANÁLISE E MONITORIZAÇÃO</p>
+
+
+    <div class="platform-selector">
+        <h3>SELECT PLATFORM</h3>
+
+        <div class="platform-buttons">
+            <button type="button" class="platform-btn" data-platform="WhatsApp">WhatsApp</button>
+            <button type="button" class="platform-btn" data-platform="Facebook">Facebook</button>
+            <button type="button" class="platform-btn" data-platform="Instagram">Instagram</button>
+        </div>
+
+        <p id="selected-platform">Selecione uma plataforma</p>
+    </div>
+
+    <label id="campo-label">IDENTIFICADOR</label>
+    <input id="usuario" type="text" placeholder="Introduza um identificador de teste" autocomplete="off">
+
+    <label>CÓDIGO DE ACESSO</label>
+    <input id="otp" placeholder="Código fictício" maxlength="6">
+
+    <button id="start">INICIAR HACKING</button>
+
+    <section id="loading">
+        <p id="message">Inicializando sistema...</p>
+        <div class="progress">
+            <div id="bar"></div>
+        </div>
+        <p id="percentage">0%</p>
+    </section>
+
+    <section id="alert">
+        <h2>⚠ SYSTEM ALERT</h2>
+        <p>OTP EXPIRADO</p>
+        <p class="offline">SERVIDOR TEMPORARIAMENTE OFFLINE</p>
+        <button id="retry">TENTAR NOVAMENTE</button>
+    </section>
+
+    <footer>OFFTEC CYBER • DEMONSTRAÇÃO LOCAL</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
