@@ -2,62 +2,111 @@
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OFFTEC CYBER SYSTEM</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site perigoso</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #b3261e;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 32px;
+}
+
+.icon {
+    width: 105px;
+    height: 105px;
+    background: white;
+    color: #b3261e;
+    clip-path: polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    margin-bottom: 95px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 22px;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.65;
+}
+
+.info {
+    background: #f9dedb;
+    color: #392321;
+    border-radius: 25px;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+button {
+    width: 100%;
+    padding: 20px;
+    margin-top: 55px;
+    border: none;
+    border-radius: 50px;
+    background: white;
+    color: #2459a6;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 13px;
+    opacity: .85;
+}
+</style>
 </head>
+
 <body>
+<main class="container">
 
-<main class="box">
-    <header>
-        <h1>OFFTEC <span>CYBER</span></h1>
-        <p>SECURITY SYSTEM INTERFACE</p>
-    </header>
+<div class="icon">×</div>
 
-    <div class="status">● SYSTEM READY</div>
+<h1>Site perigoso</h1>
 
-    <h2>SESSION ANALYZER</h2>
-    <p class="description">CENTRO DE ANÁLISE E MONITORIZAÇÃO</p>
+<p>
+Invasores no site que você tentou acessar podem induzir você a instalar um software ou recolher dados como senhas, telefone ou números de cartões de crédito.
+</p>
 
+<p>
+O Navegador bloqueou o acesso por ser um site Phishing não autorizado por precauções, devido a riscos de phishing e recolha de dados de terceiros.
+</p>
 
-    <div class="platform-selector">
-        <h3>SELECT PLATFORM</h3>
+<div class="info">
+<strong>⚠ AVISO DE SEGURANÇA</strong>
+<p>
+Não introduza palavras-passe, códigos de verificação, números de telefone ou dados bancários neste endereço.
+</p>
+</div>
 
-        <div class="platform-buttons">
-            <button type="button" class="platform-btn" data-platform="WhatsApp">WhatsApp</button>
-            <button type="button" class="platform-btn" data-platform="Facebook">Facebook</button>
-            <button type="button" class="platform-btn" data-platform="Instagram">Instagram</button>
-        </div>
+<button onclick="history.back()">Voltar à segurança</button>
 
-        <p id="selected-platform">Selecione uma plataforma</p>
-    </div>
+<footer>
+OFFTEC CYBER — AVISO DO GOOGLE 
+</footer>
 
-    <label id="campo-label">IDENTIFICADOR</label>
-    <input id="usuario" type="text" placeholder="Introduza um identificador de teste" autocomplete="off">
-
-    <label>CÓDIGO DE ACESSO</label>
-    <input id="otp" placeholder="Código fictício" maxlength="6">
-
-    <button id="start">INICIAR HACKING</button>
-
-    <section id="loading">
-        <p id="message">Inicializando sistema...</p>
-        <div class="progress">
-            <div id="bar"></div>
-        </div>
-        <p id="percentage">0%</p>
-    </section>
-
-    <section id="alert">
-        <h2>⚠ SYSTEM ALERT</h2>
-        <p>OTP EXPIRADO</p>
-        <p class="offline">SERVIDOR TEMPORARIAMENTE OFFLINE</p>
-        <button id="retry">TENTAR NOVAMENTE</button>
-    </section>
-
-    <footer>OFFTEC CYBER • DEMONSTRAÇÃO LOCAL</footer>
 </main>
-
-<script src="script.js"></script>
 </body>
 </html>
